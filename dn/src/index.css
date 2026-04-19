@@ -1,0 +1,20 @@
+html,
+body {
+    background-color:rgb(209, 236, 173);
+}
+.container{
+    display:flex;
+    width:200px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border:solid black 4px;
+    border-radius:7px;
+    background-color:rgb(218, 225, 225);
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(57, 58, 59);
+    margin-top: 5px;
+    margin-bottom: 4px;
+}
